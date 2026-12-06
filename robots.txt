@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Origin: https://gfroanalytics.com (update this URL with the CNAME when the domain changes).
+Sitemap: https://gfroanalytics.com/sitemap.xml
