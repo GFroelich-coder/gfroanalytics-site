@@ -1,18 +1,21 @@
 /* Froelich Analytics
-   Palette from the redesign: navy, one teal accent, warm off-white, mid-gray.
+   Palette sampled from the logo and banner: near-black navy, electric blue.
    To change the public domain, see the comment in js/site.js. */
 
 :root {
-  --navy: #0b2545;
-  --accent: #1f7a8c;
-  --accent-dark: #186274;
-  --bg: #f7f5f0;
-  --paper: #ffffff;
-  --muted: #5b6573;
-  --line: #e4dfd6;
-  --ink-on-navy: #f7f5f0;
-  --ink-on-navy-soft: #e4e0d8;
-  --header-height: 4.25rem;
+  --bg: #040e19;
+  --paper: #071625;
+  --card: #0c1c2e;
+  --text: #f4f7fb;
+  --navy: #020910;
+  --accent: #3ec6ff;
+  --accent-bright: #8ae6ff;
+  --ink: #041018;
+  --muted: #b7c6d6;
+  --line: rgba(62, 198, 255, 0.22);
+  --ink-on-navy: #f4f7fb;
+  --ink-on-navy-soft: #b7c6d6;
+  --header-height: 4.5rem;
   --measure: 40rem;
   --space: 1.25rem;
 }
@@ -32,7 +35,7 @@ body {
   font-family: "DM Sans", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   font-size: 1.0625rem;
   line-height: 1.65;
-  color: var(--navy);
+  color: var(--text);
   background: var(--bg);
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -124,13 +127,13 @@ a:visited {
 }
 
 :focus-visible {
-  outline: 2px solid var(--navy);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
 
 ::selection {
   background: var(--accent);
-  color: #fff;
+  color: var(--ink);
 }
 
 [id] {
@@ -154,8 +157,8 @@ a:visited {
   left: 0.75rem;
   top: 0;
   transform: translateY(-150%);
-  background: var(--navy);
-  color: #fff;
+  background: var(--accent);
+  color: var(--ink);
   padding: 0.7rem 1rem;
   z-index: 80;
   font-weight: 600;
@@ -165,7 +168,7 @@ a:visited {
 .skip-link:focus {
   position: fixed;
   transform: none;
-  outline-color: #fff;
+  outline-color: var(--ink);
 }
 
 .container {
@@ -186,8 +189,9 @@ a:visited {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: #fff;
+  background: rgba(4, 14, 25, 0.92);
   border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(12px);
 }
 
 .header-bar {
@@ -199,17 +203,43 @@ a:visited {
 
 .wordmark,
 .wordmark:visited {
-  color: var(--navy);
-  font-weight: 600;
-  font-size: 1.05rem;
-  letter-spacing: -0.02em;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--text);
   text-decoration: none;
-  line-height: 1.2;
+  line-height: 1.05;
   white-space: nowrap;
 }
 
-.wordmark:hover {
+.wordmark img {
+  width: 48px;
+  height: 48px;
+  border-radius: 4px;
+}
+
+.wordmark__name,
+.wordmark__line {
+  display: block;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.wordmark__name {
+  color: var(--text);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+}
+
+.wordmark__line {
+  margin-top: 0.18rem;
   color: var(--accent);
+  font-size: 0.62rem;
+  letter-spacing: 0.22em;
+}
+
+.wordmark:hover .wordmark__name {
+  color: var(--accent-bright);
 }
 
 .wordmark {
@@ -226,7 +256,7 @@ a:visited {
   padding: 0;
   border: 0;
   background: transparent;
-  color: var(--navy);
+  color: var(--text);
   cursor: pointer;
 }
 
@@ -277,7 +307,7 @@ a:visited {
 
 .nav-list a,
 .nav-list a:visited {
-  color: var(--navy);
+  color: var(--text);
   text-decoration: none;
   display: flex;
   align-items: center;
@@ -308,7 +338,7 @@ a:visited {
     left: 0;
     right: 0;
     top: 100%;
-    background: #fff;
+    background: #071625;
     border-bottom: 1px solid var(--line);
     z-index: 50;
     padding-top: 0.35rem;
@@ -334,7 +364,7 @@ a:visited {
   min-height: 44px;
   padding: 0.65rem 1.1rem;
   background: var(--accent);
-  color: #fff;
+  color: var(--ink);
   border: 1px solid var(--accent);
   border-radius: 2px;
   font-weight: 600;
@@ -346,21 +376,21 @@ a:visited {
 }
 
 .btn:hover {
-  background: var(--accent-dark);
-  border-color: var(--accent-dark);
-  color: #fff;
+  background: var(--accent-bright);
+  border-color: var(--accent-bright);
+  color: var(--ink);
 }
 
 .btn-secondary,
 .btn-secondary:visited {
   background: transparent;
-  color: var(--navy);
-  border-color: var(--navy);
+  color: var(--text);
+  border-color: var(--accent);
 }
 
 .btn-secondary:hover {
-  background: var(--navy);
-  color: #fff;
+  background: var(--accent);
+  color: var(--ink);
 }
 
 .btn-header {
@@ -369,7 +399,70 @@ a:visited {
 }
 
 .hero {
-  padding: 3.25rem 0 3.5rem;
+  position: relative;
+  overflow: hidden;
+  padding: 3.5rem 0 4rem;
+  background:
+    radial-gradient(ellipse 42% 80% at 92% 45%, rgba(62, 198, 255, 0.2), transparent 58%),
+    radial-gradient(ellipse 30% 50% at 100% 80%, rgba(226, 171, 112, 0.14), transparent 60%),
+    radial-gradient(ellipse 36% 70% at 0% 100%, rgba(14, 110, 180, 0.28), transparent 62%),
+    linear-gradient(180deg, #071422 0%, #040e19 100%);
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+
+.hero::before {
+  right: -8%;
+  top: -30%;
+  width: 58%;
+  height: 160%;
+  background: linear-gradient(
+    118deg,
+    transparent 42%,
+    rgba(62, 198, 255, 0.16) 48%,
+    rgba(186, 236, 255, 0.28) 50%,
+    rgba(226, 171, 112, 0.22) 53%,
+    transparent 62%
+  );
+  filter: blur(1px);
+}
+
+.hero::after {
+  inset: 0;
+  background-image:
+    radial-gradient(circle, rgba(196, 236, 255, 0.85) 0 1px, transparent 1.6px),
+    radial-gradient(circle, rgba(62, 198, 255, 0.55) 0 1.2px, transparent 2px);
+  background-size: 170px 130px, 240px 190px;
+  background-position: 78% 22%, 92% 68%;
+  opacity: 0.55;
+  mask-image: linear-gradient(90deg, transparent 48%, #000 78%);
+}
+
+.hero__content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  max-width: 14em;
+  font-weight: 500;
+}
+
+.accent {
+  color: var(--accent);
+}
+
+.hero-kicker {
+  margin: 0 0 1.35rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .page-hero {
@@ -438,14 +531,15 @@ a:visited {
 }
 
 .card {
-  background: var(--paper);
+  background: var(--card);
   border: 1px solid var(--line);
   padding: 1.35rem 1.2rem 1.45rem;
   height: 100%;
+  box-shadow: inset 0 1px 0 rgba(142, 220, 255, 0.12);
 }
 
 .band .card {
-  background: var(--bg);
+  background: #0a2033;
 }
 
 .card p {
@@ -552,7 +646,7 @@ a:visited {
   font-size: 1.75rem;
   font-weight: 500;
   letter-spacing: 0.08em;
-  color: var(--navy);
+  color: var(--text);
 }
 
 .portrait .placeholder {
@@ -573,7 +667,7 @@ a:visited {
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--navy);
+  color: var(--accent);
 }
 
 .placeholder__text {
@@ -583,7 +677,10 @@ a:visited {
 }
 
 .cta-band {
-  background: var(--navy);
+  background:
+    radial-gradient(ellipse 55% 90% at 0% 100%, rgba(62, 198, 255, 0.16), transparent 60%),
+    radial-gradient(ellipse 45% 80% at 100% 0%, rgba(20, 120, 190, 0.28), transparent 55%),
+    #06101c;
   color: var(--ink-on-navy);
   padding: 4.25rem 0;
 }
@@ -608,7 +705,7 @@ a:visited {
 
 .cta-band :focus-visible,
 .site-footer :focus-visible {
-  outline-color: #fff;
+  outline-color: var(--accent-bright);
 }
 
 .cta-band .btn {
@@ -757,7 +854,7 @@ a:visited {
 .principles li {
   margin: 0;
   padding: 1.2rem 1.15rem 1.3rem;
-  background: var(--paper);
+  background: var(--card);
   border: 1px solid var(--line);
 }
 
@@ -860,9 +957,9 @@ a:visited {
   margin: 0;
   padding: 0.7rem 0.8rem;
   font: inherit;
-  color: var(--navy);
-  background: #fff;
-  border: 1px solid #c9c3b8;
+  color: var(--text);
+  background: #071422;
+  border: 1px solid #245572;
   border-radius: 2px;
   min-height: 44px;
 }
@@ -874,9 +971,9 @@ a:visited {
 
 .field input:focus-visible,
 .field textarea:focus-visible {
-  outline: 2px solid var(--navy);
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
-  border-color: var(--navy);
+  border-color: var(--accent);
 }
 
 .form-note {
@@ -925,7 +1022,7 @@ a:visited {
   }
 
   .hero {
-    padding: 4.75rem 0 4.5rem;
+    padding: 5rem 0 4.75rem;
   }
 
   .page-hero {
@@ -1013,9 +1110,26 @@ a:visited {
   }
 }
 
+@media (max-width: 420px) {
+  .wordmark img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .wordmark__name {
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+  }
+
+  .wordmark__line {
+    font-size: 0.56rem;
+    letter-spacing: 0.14em;
+  }
+}
+
 @media (max-width: 380px) {
   .wordmark {
-    font-size: 0.95rem;
+    gap: 0.45rem;
   }
 
   .btn-header {
