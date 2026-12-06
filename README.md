@@ -50,12 +50,10 @@ Copy uses we and our, matching the LinkedIn overview. Headquarters are Green Bay
 Anything still waiting on a fact is marked on the page with **To confirm**, **To add**, or **Optional**.
 
 1. **Headshot (about).** Save it as `images/gregg-froelich.jpg` and replace the GF box. Suggested alt text: "Gregg Froelich, founder of Froelich Analytics."
-2. **How engagements work (services).** Formats and typical duration, for example an ongoing fractional retainer, a fixed-scope assessment, or project work. Do not publish pricing unless you decide to.
-3. **Where you work, beyond headquarters (services).** Confirm whether to add remote clients nationwide, on site in Northeast Wisconsin, or both. Structured data `areaServed` is Green Bay only until this is confirmed.
-4. **About bio.** Why the move into fractional leadership.
-5. **About, optional.** A family or community line. Leave it out if you do not want one.
-6. **Credentials (about).** Certifications, education, speaking, or publications. Only items actually held. Delete the section if there is nothing to show.
-7. **Legal name.** Footer copyright is G-Fro Analytics, LLC until the name amendment is accepted.
+2. **About bio.** Why the move into fractional leadership.
+3. **About, optional.** A family or community line. Leave it out if you do not want one.
+4. **Credentials (about).** Certifications, education, speaking, or publications. Only items actually held. Delete the section if there is nothing to show.
+5. **Legal name.** Footer copyright is G-Fro Analytics, LLC until the name amendment is accepted.
 
 Nothing on the site invents clients, results, testimonials, or case studies.
 
