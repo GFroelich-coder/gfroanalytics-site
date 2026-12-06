@@ -1146,9 +1146,19 @@ a:visited {
   }
 }
 
+@media (min-width: 800px) {
+  .card-grid.engagement-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
 @media (min-width: 1000px) {
   .card-grid {
     grid-template-columns: repeat(4, 1fr);
+  }
+
+  .card-grid.engagement-grid {
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .serve-grid {

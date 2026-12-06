@@ -6,7 +6,6 @@
   <!--
     Domain: https://gfroanalytics.com (see CNAME).
     When the domain changes, replace that origin in this file, the other pages, sitemap.xml, and robots.txt.
-    PLACEHOLDER: areaServed in the structured data is Green Bay, Wisconsin only, until remote versus on-site coverage is confirmed.
     PLACEHOLDER: legalName stays G-Fro Analytics, LLC until the Wisconsin name amendment is accepted.
   -->
   <title>Froelich Analytics | Fractional Data &amp; Analytics Leadership</title>
@@ -63,14 +62,13 @@
           "addressRegion": "WI",
           "addressCountry": "US"
         },
-        "areaServed": {
-          "@type": "City",
-          "name": "Green Bay",
-          "containedInPlace": {
-            "@type": "State",
-            "name": "Wisconsin"
-          }
-        },
+        "areaServed": [
+          {
+            "@type": "AdministrativeArea",
+            "name": "Northeast Wisconsin"
+          },
+          "Remote engagements anywhere"
+        ],
         "sameAs": [
           "https://www.linkedin.com/company/froelichanalytics"
         ]
