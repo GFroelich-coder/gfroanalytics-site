@@ -50,17 +50,16 @@ Anything still waiting on a fact is marked on the page with **To confirm**, **To
 1. **Headshot (about).** Save it as `images/gregg-froelich.jpg` and replace the GF box. Suggested alt text: "Gregg Froelich, founder of Froelich Analytics."
 2. **Intro conversation.** Whether to offer a no-obligation conversation, and for how long. The draft said 30 minutes. This note is on the home closing band and on Contact. It is not stated as a promise.
 3. **How engagements work (services).** Formats and typical duration, for example an ongoing fractional retainer, a fixed-scope assessment, or project work. Do not publish pricing unless you decide to.
-4. **Who this is for (services).** Organization size, or the kind of leader who needs data strategy but not a full-time chief data officer. Industries of experience are already stated. This note is about who the work is for.
-5. **Where you work, beyond headquarters (services).** Confirm whether to add remote clients nationwide, on site in Northeast Wisconsin, or both. Structured data `areaServed` is Green Bay only until this is confirmed.
-6. **How we work (approach).** The five steps are a draft. Edit them so they match how an engagement actually runs.
-7. **About bio.** Why the move into fractional leadership.
-8. **About, optional.** A family or community line. Leave it out if you do not want one.
-9. **Credentials (about).** Certifications, education, speaking, or publications. Only items actually held. Delete the section if there is nothing to show.
-10. **Reply time (contact).** How soon you will reply, in business days.
-11. **Email.** `gfroelich@gfroanalytics.com` is the working address. Replace it when an address at the new domain exists.
-12. **Scheduling (contact).** An optional calendar booking link.
-13. **Privacy line (contact).** The sentence on the form matches this email setup: the site does not store what people type. Replace it if you add a booking tool or a form service.
-14. **Legal name.** Footer copyright is G-Fro Analytics, LLC until the name amendment is accepted.
+4. **Where you work, beyond headquarters (services).** Confirm whether to add remote clients nationwide, on site in Northeast Wisconsin, or both. Structured data `areaServed` is Green Bay only until this is confirmed.
+5. **How we work (approach).** The five steps are a draft. Edit them so they match how an engagement actually runs.
+6. **About bio.** Why the move into fractional leadership.
+7. **About, optional.** A family or community line. Leave it out if you do not want one.
+8. **Credentials (about).** Certifications, education, speaking, or publications. Only items actually held. Delete the section if there is nothing to show.
+9. **Reply time (contact).** How soon you will reply, in business days.
+10. **Email.** `gfroelich@gfroanalytics.com` is the working address. Replace it when an address at the new domain exists.
+11. **Scheduling (contact).** An optional calendar booking link.
+12. **Privacy line (contact).** The sentence on the form matches this email setup: the site does not store what people type. Replace it if you add a booking tool or a form service.
+13. **Legal name.** Footer copyright is G-Fro Analytics, LLC until the name amendment is accepted.
 
 Nothing on the site invents clients, results, testimonials, or case studies.
 
