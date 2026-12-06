@@ -589,6 +589,14 @@ a:visited {
   gap: 2rem;
 }
 
+.proof-line {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.45;
+}
+
 .tags {
   margin: 1.25rem 0 0;
   color: var(--muted);
