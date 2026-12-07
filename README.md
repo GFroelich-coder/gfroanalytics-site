@@ -59,7 +59,7 @@ Nothing on the site invents clients, results, testimonials, or case studies.
 
 ## Notes
 
-- `images/logo.png` is the supplied Froelich Analytics logo. `images/logo-mark.png` is the F cropped from it for the header and small icons.
+- `images/logo.png` is the full Froelich Analytics logo. The header and favicon use `assets/logo-f-mark.png`, the F mark with the dark backdrop removed.
 - `images/GFro_Analytics_Logo.png` is the retired mark. It is not used on the pages.
 - `fonts/OFL.txt` is the license for DM Sans, which the site hosts itself.
 - `404.html` is the GitHub Pages missing-page file. It is marked `noindex`.

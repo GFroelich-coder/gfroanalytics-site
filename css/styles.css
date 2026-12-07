@@ -213,9 +213,8 @@ a:visited {
 }
 
 .wordmark img {
-  width: 48px;
-  height: 48px;
-  border-radius: 4px;
+  width: 40px;
+  height: 40px;
 }
 
 .wordmark__name,
@@ -1176,8 +1175,8 @@ a:visited {
 
 @media (max-width: 420px) {
   .wordmark img {
-    width: 40px;
-    height: 40px;
+    width: 36px;
+    height: 36px;
   }
 
   .wordmark__name {
